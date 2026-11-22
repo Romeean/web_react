@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
-import {useNavigateCountdown} from "../hooks/useNavigateCountdown.js";
+import {useNavigateCountdown} from "../hooks/useNavigateCountdown.jsx";
 
 export default function ContactFormRHF() {
     const [status, setStatus] = useState('idle');

@@ -1,5 +1,5 @@
 import { createSlice } from '@reduxjs/toolkit';
-import { fetchEmployees } from './employeesThunks.js';
+import { fetchEmployees } from './employeesThunk.js';
 
 const initialState = {
     items: [],

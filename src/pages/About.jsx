@@ -1,7 +1,7 @@
 import {useEffect, useMemo, useState} from 'react';
 import EmployeeCard from '../components/EmployeeCard.jsx';
 import {useDispatch, useSelector} from "react-redux";
-import {fetchEmployees} from "../features/employees/employeesThunks.js";
+import {fetchEmployees} from "../features/employees/employeesThunk.js";
 
 
 export default function About() {

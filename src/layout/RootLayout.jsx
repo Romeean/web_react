@@ -1,7 +1,7 @@
 import { Outlet, useLocation } from "react-router";
-import Header from "./components/Header.jsx";
-import Sidenav from "./components/Sidenav.jsx";
-import Footer from "./components/Footer.jsx";
+import Header from "../components/Header.jsx";
+import Sidenav from "../components/Sidenav.jsx";
+import Footer from "../components/Footer.jsx";
 
 export default function RootLayout() {
     const location = useLocation();

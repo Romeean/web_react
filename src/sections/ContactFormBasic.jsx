@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigateCountdown } from "../hooks/useNavigateCountdown.js";
+import { useNavigateCountdown } from "../hooks/useNavigateCountdown.jsx";
 
 export default function ContactFormBasic() {
     const [status, setStatus] = useState('idle');
